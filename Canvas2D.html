@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Canvas Shapes</title>
+</head>
+<body>
+<canvas id="myCanvas" width="600" height="400" style="border:1px solid black;"></canvas>
+
+<script>
+let canvas = document.getElementById("myCanvas");
+let c = canvas.getContext("2d");
+
+// Rectangle
+c.fillStyle = "lightblue";
+c.fillRect(20, 20, 100, 60);
+c.strokeRect(20, 20, 100, 60);
+
+// Line
+c.beginPath();
+c.moveTo(150, 50);
+c.lineTo(250, 50);
+c.strokeStyle = "green";
+c.stroke();
+
+// Circle
+c.beginPath();
+c.arc(100, 150, 50, 0, 2 * Math.PI);
+c.strokeStyle = "red";
+c.stroke();
+
+// Triangle
+c.beginPath();
+c.moveTo(250, 120);
+c.lineTo(200, 220);
+c.lineTo(300, 220);
+c.closePath();
+c.strokeStyle = "purple";
+c.stroke();
+
+// Pentagon
+c.beginPath();
+c.moveTo(400, 80);
+c.lineTo(450, 130);
+c.lineTo(420, 190);
+c.lineTo(380, 190);
+c.lineTo(350, 130);
+c.closePath();
+c.strokeStyle = "orange";
+c.stroke();
+
+// Ellipse
+c.beginPath();
+c.ellipse(450, 250, 80, 40, 0, 0, 2 * Math.PI);
+c.strokeStyle = "blue";
+c.stroke();
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COURSE ENROLLMENT</title>
+<STYle>
+h1{
+    text-align: center;
+    background-color: blanchedalmond;
+}
+.submit{
+    text-align: center;
+}
+body{
+   padding-inline:5%
+}
+
+</STYle>
+</head>
+<body>
+    <h1>Course Enrollment Form</h1>
+</body>
+<form action="sucessfull">
+    Student Name:<input type="text"> <br>
+    Roll No:<input type="Number" style="border-color: red;"><br>
+    Email:<input type="email">
+    <fieldset style="border-color:red;">
+        <legend>Course Selection</legend>
+        <input type="checkbox"><label for="checkbox">Data Sceince</label>
+        <input type="checkbox"><label for="checkbox">AIML</label>
+        <input type="checkbox"><label for="checkbox">CS</label>
+        <input type="checkbox"><label for="checkbox">IT</label>
+    </fieldset>
+    <FIEldset>
+        <LEGENd>Mode Of Study</LEGENd>
+        <input type="radio" id="on" value="on" name="mode"checked><label for="radio">Online</label>
+        <input type="radio" id="of" value="of" name="mode" checked><label for="radio">Ofline</label>
+    </FIEldset>
+    <label for="Submit"></label>
+    <input type="submit" name="Submit" id="submit">
+</form>
+</html>

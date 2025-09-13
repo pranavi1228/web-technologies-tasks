@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <article>
+        <h1>Pranavi</h1>
+        <p>Bittuu</p>
+    </article>
+    <article>
+        <h1>Pinky</h1>
+        <P>Vamshi</P>
+    </article>
+    <article>
+  <h2>Breaking News: New Technology Released</h2>
+  <p>Today, a new AI technology was released that is changing the world...</p>
+</article>
+
+<article>
+  <h2>Blog Post: My Travel Experience</h2>
+  <p>I recently visited Japan and had an amazing time exploring Tokyo...</p>
+</article>
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+<label for="cars">Choose a car:</label>
+<select id="cars" name="cars">
+  <option value="volvo">Volvo</option>
+  <option value="bmw">BMW</option>
+  <option value="audi">Audi</option>
+  <option value="tesla">Tesla</option>
+</select>
+<section>
+  <h2>About Us</h2>
+  <p>We are a company dedicated to making AI tools...</p>
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <p>We provide web development, cloud hosting, and consulting.</p>
+</section>
+<article>
+  <h2>Benefits of Morning Exercise</h2>
+  <p>Exercising in the morning can boost your energy and improve focus...</p>
+
+  <aside>
+    <h3>Did you know?</h3>
+    <p>Studies show that morning workouts can improve sleep quality.</p>
+  </aside>
+</article>
+<p contenteditable="true">
+  You can edit this text by clicking here and typing!
+</p>
+<button data-user-id="123" data-role="admin">
+  Click Me
+</button>
+<script>
+  let btn = document.querySelector("button");
+
+  // Read data attributes
+  console.log(btn.dataset.userId);  // 123
+  console.log(btn.dataset.role);    // admin
+
+  // Change data attribute
+  btn.dataset.role = "editor";  
+  console.log(btn.dataset.role);    // editor
+</script>
+
+</body>
+</html>
